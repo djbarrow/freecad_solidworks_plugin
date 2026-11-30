@@ -118,8 +118,8 @@ BASE = {
                "curve_form:u bspline_vertices:p knot_mult:p knots:p"),
     137: _spec(_GEOM + " surface:p b_curve:p original:p tolerance_to_original:f"),
     141: _spec("owner:p next:p previous:p shared_geometry:p"),
-    163: _spec("axis_pt:v axis_dir:v point:v hand:c turns:i pitch:f tol:f"),
-    184: _spec("axis_pt:v axis_dir:v hand:c turns:i pitch:f gap:f tol:f"),
+    163: _spec("axis_pt:v axis_dir:v hand:c point:v pitch:f tol:f"),
+    184: _spec("axis_pt:v axis_dir:v point:v hand:c turns:f pitch:f gap:f tol:f"),
 }
 
 NAMES = {
